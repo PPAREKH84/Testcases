@@ -1,0 +1,56 @@
+1. cntrl+shift+P --> to see all commands and install palywright from VS studio.
+cntrl+shift+G - to commit to git
+npx playwright test - to run test from command terminal
+
+add - playwright vs code extension and codegen from vs code
+
+https://cscgithub.cscglobal.com/SHD/PlaywrightAutomation  ---path for automation playwright 
+
+What is type script --> It is Java script with types. Add safety by catching error during development instead of runtime.
+
+Why Type Script and Not Java script:
+1. Easier to build automation scripts, clean and maintain.
+2. Provides better auto-complete, fewer bugs and clearer code.
+3. Types defines what kind of value a variable can store.
+
+pre-requisite for type scripts and playwirght:
+1. Node.js
+2. visual code - windows
+3. Typescript to install - 
+You cannot run type script directly. Need to convert sciprt into java script and than run the files.
+Go to CMD or VS --> terminal -> new terminal --> cmd/bash/powersheel
+npm install -g typescript
+ 
+ Commands:
+ To comment single line: Cntrl+/
+ TO comment all lines - select all lines and than comment : control+/
+ 
+ To run only typescript command:
+ in cmd or bash or powersheel - 1st convert type script to java script using below command than run js file to execute the type script code.
+ 1. PS C:\Type_Script_Practice> tsc practice_sample.ts
+PS C:\Type_Script_Practice> node practice_sample.js
+
+another way to run command: in Bash and Cmd
+tsc practice_sample.ts && node practice_sample.js
+
+In Powershell - tsc practice_sample.ts; node practice_sample.js
+
+* When store value of different type in array it is called tuple. You can use any keyword to store different values.
+
+Either Interface or Type can be used 
+
+In Order to create test data and object , it is recommeded to use interface. it will help to manage the code easily and looks clean.
+
+CLass - Group related data and actions together. Help orgazie code structure automation framework.
+Methods - they are functions defined inside classe. they perform action related to class.
+
+Object & method calling: objects are created under classes. They allow access to class properties and method.
+Methods are executed using dot operator.
+
+Constructor: Runs automatically when object is created. It initializes value and prepares the class for use.
+Constructor parameters can also have types.
+
+Import/Export --> Split code into multiple files. Improves maintainbility.
+
+If you export with default keyword no need to use {} in 2nd file where you import the class. Just provide the name. 
+If you don't provide default with export in class, you should provide {} in 2nd file during import.
